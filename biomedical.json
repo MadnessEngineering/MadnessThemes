@@ -3103,7 +3103,8 @@
       "spells": "Analyses",
       "related": "Related Assays",
       "sessions": "Linked Sessions",
-      "coordinates": "Spatial Coordinates"
+      "coordinates": "Spatial Coordinates",
+      "questions": "Clinical Questions"
     },
     "spells": {
       "empty": "No analyses performed on this assay yet.",
@@ -3114,14 +3115,38 @@
       "empty": "No related assays found in this study.",
       "count": "{{count}} related assays"
     },
+    "questions": {
+      "none": "No clinical questions on this assay yet.",
+      "open": "open",
+      "answered": "answered",
+      "openChip": "open questions",
+      "ask": "Ask a Question",
+      "newHeading": "New clinical question",
+      "questionLabel": "Question",
+      "optionsLabel": "Options, one per line",
+      "optionsHelp": "At least two. A leading * marks the indicated option; \" — \" splits a label from its detail.",
+      "submit": "Ask",
+      "asking": "Asking…"
+    },
     "sessions": {
-      "empty": "No sessions linked to this assay.",
-      "hint": "Link sessions via the Lab Assistant.",
-      "count": "{{count}} linked sessions"
+      "none": "No sessions are linked to this assay.",
+      "howToLink": "Agents record theirs in metadata.session; a chat session links itself when it is started from an assay.",
+      "agent": "Agent session",
+      "chat": "Chat sessions",
+      "messages": "messages"
     },
     "coordinates": {
-      "empty": "No coordinates assigned to this assay.",
-      "hint": "Run pattern analysis to assign spatial coordinates."
+      "notPlaced": "This assay has not been placed yet.",
+      "howToPlace": "Drag it in the War Room or SwarmDesk and its position is shown here.",
+      "noProject": "this study",
+      "layer": "War Room layer",
+      "elevation": "SwarmDesk height",
+      "placed": "placed",
+      "mapLabel": "Map of placed assays in",
+      "thisTodo": "This assay",
+      "clickToOpen": "Click to open",
+      "othersPlaced": "other placed assays in",
+      "nearest": "Nearest assays"
     },
     "fields": {
       "status": "Status",

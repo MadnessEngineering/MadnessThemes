@@ -3103,7 +3103,8 @@
       "spells": "Diagnostics",
       "related": "Related Tickets",
       "sessions": "Sessions",
-      "coordinates": "Coordinates"
+      "coordinates": "Coordinates",
+      "questions": "Operational Questions"
     },
     "spells": {
       "empty": "No diagnostics run on this ticket yet.",
@@ -3114,14 +3115,38 @@
       "empty": "No related tickets found in this project.",
       "count": "{{count}} related tickets"
     },
+    "questions": {
+      "none": "No questions raised on this ticket yet.",
+      "open": "open",
+      "answered": "acked",
+      "openChip": "open questions",
+      "ask": "Raise a Question",
+      "newHeading": "New question",
+      "questionLabel": "Question",
+      "optionsLabel": "Options, one per line",
+      "optionsHelp": "At least two. A leading * marks the canonical option; \" — \" splits a label from its detail.",
+      "submit": "Raise",
+      "asking": "Raising…"
+    },
     "sessions": {
-      "empty": "No sessions linked to this ticket.",
-      "hint": "Link sessions via the AI chat.",
-      "count": "{{count}} linked sessions"
+      "none": "No sessions are linked to this ticket.",
+      "howToLink": "Agents record theirs in metadata.session; a chat session links itself when it is started from a ticket.",
+      "agent": "Agent session",
+      "chat": "Chat sessions",
+      "messages": "messages"
     },
     "coordinates": {
-      "empty": "No coordinates assigned to this ticket.",
-      "hint": "Run a geomancy diagnostic to assign spatial coordinates."
+      "notPlaced": "This ticket has not been placed yet.",
+      "howToPlace": "Drag it in the War Room or SwarmDesk and its position shows up here.",
+      "noProject": "this service",
+      "layer": "War Room layer",
+      "elevation": "SwarmDesk height",
+      "placed": "placed",
+      "mapLabel": "Map of placed tickets in",
+      "thisTodo": "This ticket",
+      "clickToOpen": "Click to open",
+      "othersPlaced": "other placed tickets in",
+      "nearest": "Nearest tickets"
     },
     "fields": {
       "status": "Status",

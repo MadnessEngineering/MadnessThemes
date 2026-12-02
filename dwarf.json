@@ -3103,7 +3103,8 @@
       "spells": "Spells",
       "related": "Related",
       "sessions": "Sessions",
-      "coordinates": "Coordinates"
+      "coordinates": "Coordinates",
+      "questions": "Questions"
     },
     "spells": {
       "empty": "No spells have been cast on this todo yet.",
@@ -3114,14 +3115,38 @@
       "empty": "No related todos found in this project.",
       "count": "{{count}} related todos"
     },
+    "questions": {
+      "none": "No questions on this task yet.",
+      "open": "open",
+      "answered": "answered",
+      "openChip": "open questions",
+      "ask": "Ask a Question",
+      "newHeading": "New question",
+      "questionLabel": "Question",
+      "optionsLabel": "Options, one per line",
+      "optionsHelp": "At least two. A leading * marks the sound pick; \" — \" splits a label from its detail.",
+      "submit": "Ask",
+      "asking": "Asking…"
+    },
     "sessions": {
-      "empty": "No sessions linked to this todo.",
-      "hint": "Link sessions via the AI chat.",
-      "count": "{{count}} linked sessions"
+      "none": "No sessions linked to this task.",
+      "howToLink": "Agents record theirs in metadata.session. A chat session links itself when started from a task.",
+      "agent": "Agent session",
+      "chat": "Chat sessions",
+      "messages": "messages"
     },
     "coordinates": {
-      "empty": "No coordinates assigned to this todo.",
-      "hint": "Cast a geomancy spell to assign spatial coordinates."
+      "notPlaced": "This task hasn't been placed yet.",
+      "howToPlace": "Drag it in the War Room or SwarmDesk. Its spot shows up here.",
+      "noProject": "this project",
+      "layer": "War Room layer",
+      "elevation": "SwarmDesk height",
+      "placed": "placed",
+      "mapLabel": "Map of placed tasks in",
+      "thisTodo": "This task",
+      "clickToOpen": "Click to open",
+      "othersPlaced": "other placed tasks in",
+      "nearest": "Nearest tasks"
     },
     "fields": {
       "status": "Status",

@@ -1005,7 +1005,8 @@
       "spells": "Spell Archive",
       "related": "Related Specimens",
       "sessions": "Session Genealogy",
-      "coordinates": "Geomancy Map"
+      "coordinates": "Geomancy Map",
+      "questions": "Arcane Questions"
     },
     "spells": {
       "empty": "No incantations have been cast upon this specimen yet.",
@@ -1016,14 +1017,38 @@
       "empty": "No kindred specimens found in this laboratory wing.",
       "count": "{{count}} kindred specimens discovered"
     },
+    "questions": {
+      "none": "No arcane questions have been posed on this specimen yet.",
+      "open": "open",
+      "answered": "settled",
+      "openChip": "open arcane questions",
+      "ask": "Pose a Question",
+      "newHeading": "New arcane question",
+      "questionLabel": "Question",
+      "optionsLabel": "Options, one per line",
+      "optionsHelp": "At least two. A leading * marks the favored option; \" — \" splits a label from its detail.",
+      "submit": "Pose",
+      "asking": "Posing…"
+    },
     "sessions": {
-      "empty": "No ritual sessions bound to this specimen.",
-      "hint": "Bind sessions through the AI familiar: 'link session to this specimen'",
-      "count": "{{count}} bound ritual sessions"
+      "none": "No ritual sessions are bound to this specimen.",
+      "howToLink": "Agents record theirs in metadata.session; a chat session binds itself when it is started from a specimen.",
+      "agent": "Agent session",
+      "chat": "Chat sessions",
+      "messages": "messages"
     },
     "coordinates": {
-      "empty": "No geomantic coordinates divined for this specimen.",
-      "hint": "Cast a geomancy ritual to divine spatial coordinates."
+      "notPlaced": "This specimen has not been placed yet.",
+      "howToPlace": "Drag it across the War Room or SwarmDesk and its spot appears here.",
+      "noProject": "this laboratory wing",
+      "layer": "War Room layer",
+      "elevation": "SwarmDesk height",
+      "placed": "placed",
+      "mapLabel": "Map of placed specimens in",
+      "thisTodo": "This specimen",
+      "clickToOpen": "Click to open",
+      "othersPlaced": "other placed specimens in",
+      "nearest": "Nearest specimens"
     },
     "fields": {
       "status": "Status",

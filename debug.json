@@ -1005,7 +1005,8 @@
       "spells": "todoDetail.tabs.spells",
       "related": "todoDetail.tabs.related",
       "sessions": "todoDetail.tabs.sessions",
-      "coordinates": "todoDetail.tabs.coordinates"
+      "coordinates": "todoDetail.tabs.coordinates",
+      "questions": "todoDetail.tabs.questions"
     },
     "spells": {
       "empty": "todoDetail.spells.empty",
@@ -1016,14 +1017,38 @@
       "empty": "todoDetail.related.empty",
       "count": "todoDetail.related.count"
     },
+    "questions": {
+      "none": "todoDetail.questions.none",
+      "open": "todoDetail.questions.open",
+      "answered": "todoDetail.questions.answered",
+      "openChip": "todoDetail.questions.openChip",
+      "ask": "todoDetail.questions.ask",
+      "newHeading": "todoDetail.questions.newHeading",
+      "questionLabel": "todoDetail.questions.questionLabel",
+      "optionsLabel": "todoDetail.questions.optionsLabel",
+      "optionsHelp": "todoDetail.questions.optionsHelp",
+      "submit": "todoDetail.questions.submit",
+      "asking": "todoDetail.questions.asking"
+    },
     "sessions": {
-      "empty": "todoDetail.sessions.empty",
-      "hint": "todoDetail.sessions.hint",
-      "count": "todoDetail.sessions.count"
+      "none": "todoDetail.sessions.none",
+      "howToLink": "todoDetail.sessions.howToLink",
+      "agent": "todoDetail.sessions.agent",
+      "chat": "todoDetail.sessions.chat",
+      "messages": "todoDetail.sessions.messages"
     },
     "coordinates": {
-      "empty": "todoDetail.coordinates.empty",
-      "hint": "todoDetail.coordinates.hint"
+      "notPlaced": "todoDetail.coordinates.notPlaced",
+      "howToPlace": "todoDetail.coordinates.howToPlace",
+      "noProject": "todoDetail.coordinates.noProject",
+      "layer": "todoDetail.coordinates.layer",
+      "elevation": "todoDetail.coordinates.elevation",
+      "placed": "todoDetail.coordinates.placed",
+      "mapLabel": "todoDetail.coordinates.mapLabel",
+      "thisTodo": "todoDetail.coordinates.thisTodo",
+      "clickToOpen": "todoDetail.coordinates.clickToOpen",
+      "othersPlaced": "todoDetail.coordinates.othersPlaced",
+      "nearest": "todoDetail.coordinates.nearest"
     },
     "fields": {
       "status": "todoDetail.fields.status",

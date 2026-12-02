@@ -3104,7 +3104,8 @@
       "spells": "Rites",
       "related": "Related Charges",
       "sessions": "Vigils",
-      "coordinates": "Coordinates"
+      "coordinates": "Coordinates",
+      "questions": "Questions"
     },
     "spells": {
       "empty": "No rites have been invoked upon this charge yet.",
@@ -3115,14 +3116,38 @@
       "empty": "No related charges found in this crusade.",
       "count": "{{count}} related charges"
     },
+    "questions": {
+      "none": "No questions have been posed on this charge yet.",
+      "open": "open",
+      "answered": "answered",
+      "openChip": "open questions",
+      "ask": "Pose a Question",
+      "newHeading": "New question",
+      "questionLabel": "Question",
+      "optionsLabel": "Options, one per line",
+      "optionsHelp": "At least two. A leading * marks the blessed option; \" — \" splits a label from its detail.",
+      "submit": "Pose",
+      "asking": "Posing…"
+    },
     "sessions": {
-      "empty": "No vigils linked to this charge.",
-      "hint": "Link vigils via the Oracle.",
-      "count": "{{count}} linked vigils"
+      "none": "No vigils are linked to this charge.",
+      "howToLink": "Agents record theirs in metadata.session; a chat vigil links itself when it is started from a charge.",
+      "agent": "Agent vigil",
+      "chat": "Chat vigils",
+      "messages": "messages"
     },
     "coordinates": {
-      "empty": "No coordinates assigned to this charge.",
-      "hint": "Invoke the geomancy rite to assign spatial coordinates."
+      "notPlaced": "This charge has not been placed yet.",
+      "howToPlace": "Drag it in the War Room or SwarmDesk and its place will be shown here.",
+      "noProject": "this crusade",
+      "layer": "War Room layer",
+      "elevation": "SwarmDesk height",
+      "placed": "placed",
+      "mapLabel": "Map of placed charges in",
+      "thisTodo": "This charge",
+      "clickToOpen": "Click to open",
+      "othersPlaced": "other placed charges in",
+      "nearest": "Nearest charges"
     },
     "fields": {
       "status": "Status",

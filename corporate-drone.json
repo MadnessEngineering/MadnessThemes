@@ -934,7 +934,8 @@
       "spells": "AI Operations",
       "related": "Cross-References",
       "sessions": "Session Lineage",
-      "coordinates": "Spatial Analytics"
+      "coordinates": "Spatial Analytics",
+      "questions": "Stakeholder Questions"
     },
     "spells": {
       "empty": "No AI operations have been executed on this action item.",
@@ -945,14 +946,38 @@
       "empty": "No cross-referenced action items found in this portfolio.",
       "count": "{{count}} cross-referenced items"
     },
+    "questions": {
+      "none": "No questions are associated with this action item.",
+      "open": "outstanding",
+      "answered": "actioned",
+      "openChip": "outstanding questions",
+      "ask": "Submit a Question",
+      "newHeading": "New question",
+      "questionLabel": "Question",
+      "optionsLabel": "Options, one per line",
+      "optionsHelp": "At least two. A leading * marks the preferred option; \" — \" splits a label from its detail.",
+      "submit": "Submit",
+      "asking": "Submitting…"
+    },
     "sessions": {
-      "empty": "No sessions associated with this action item.",
-      "hint": "Associate sessions via the AI interface for full traceability.",
-      "count": "{{count}} associated sessions"
+      "none": "No sessions are associated with this action item.",
+      "howToLink": "Agents record theirs in metadata.session; a chat session associates itself when it is started from an action item.",
+      "agent": "Agent session",
+      "chat": "Chat sessions",
+      "messages": "messages"
     },
     "coordinates": {
-      "empty": "No spatial analytics generated for this action item.",
-      "hint": "Deploy spatial analysis to generate coordinate mapping."
+      "notPlaced": "This action item has not been placed yet.",
+      "howToPlace": "Drag it in the War Room or SwarmDesk and its position is reported here.",
+      "noProject": "this portfolio",
+      "layer": "War Room layer",
+      "elevation": "SwarmDesk height",
+      "placed": "placed",
+      "mapLabel": "Map of placed action items in",
+      "thisTodo": "This action item",
+      "clickToOpen": "Click to open",
+      "othersPlaced": "other placed action items in",
+      "nearest": "Nearest action items"
     },
     "fields": {
       "status": "Status",

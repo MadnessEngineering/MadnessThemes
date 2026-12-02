@@ -1005,7 +1005,8 @@
       "spells": "Spell Archive",
       "related": "Related Specimens",
       "sessions": "Session Genealogy",
-      "coordinates": "Geomancy Map"
+      "coordinates": "Geomancy Map",
+      "questions": "Questions"
     },
     "spells": {
       "empty": "No incantations have been cast upon this specimen yet.",
@@ -1016,14 +1017,38 @@
       "empty": "No kindred specimens found in this laboratory wing.",
       "count": "{{count}} kindred specimens discovered"
     },
+    "questions": {
+      "none": "Nothing has been asked on this todo yet.",
+      "open": "open",
+      "answered": "answered",
+      "openChip": "open questions",
+      "ask": "Ask a Question",
+      "newHeading": "New question",
+      "questionLabel": "Question",
+      "optionsLabel": "Options, one per line",
+      "optionsHelp": "At least two. A leading * marks the recommended option; \" — \" splits a label from its detail.",
+      "submit": "Ask",
+      "asking": "Asking…"
+    },
     "sessions": {
-      "empty": "No ritual sessions bound to this specimen.",
-      "hint": "Bind sessions through the AI familiar: 'link session to this specimen'",
-      "count": "{{count}} bound ritual sessions"
+      "none": "No sessions are linked to this todo.",
+      "howToLink": "Agents record theirs in metadata.session; a chat session links itself when it is started from a todo.",
+      "agent": "Agent session",
+      "chat": "Chat sessions",
+      "messages": "messages"
     },
     "coordinates": {
-      "empty": "No geomantic coordinates divined for this specimen.",
-      "hint": "Cast a geomancy ritual to divine spatial coordinates."
+      "notPlaced": "This todo has not been placed yet.",
+      "howToPlace": "Drag it in the War Room or SwarmDesk and its spot shows up here.",
+      "noProject": "this project",
+      "layer": "War Room layer",
+      "elevation": "SwarmDesk height",
+      "placed": "placed",
+      "mapLabel": "Map of placed todos in",
+      "thisTodo": "This todo",
+      "clickToOpen": "Click to open",
+      "othersPlaced": "other placed todos in",
+      "nearest": "Nearest neighbours"
     },
     "fields": {
       "status": "Status",
