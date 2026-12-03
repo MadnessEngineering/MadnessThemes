@@ -3930,6 +3930,13 @@
       "updates": {
         "automatic": "shellomancy.settings.updates.automatic",
         "automaticNote": "shellomancy.settings.updates.automaticNote"
+      },
+      "ledger": {
+        "title": "shellomancy.settings.ledger.title",
+        "note": "shellomancy.settings.ledger.note",
+        "ask": "shellomancy.settings.ledger.ask",
+        "always": "shellomancy.settings.ledger.always",
+        "never": "shellomancy.settings.ledger.never"
       }
     },
     "menu": {
@@ -4276,6 +4283,11 @@
       "copper": "shellomancy.tabColor.copper",
       "moss": "shellomancy.tabColor.moss",
       "slate": "shellomancy.tabColor.slate"
+    },
+    "ledger": {
+      "offerOne": "shellomancy.ledger.offerOne",
+      "offerMany": "shellomancy.ledger.offerMany",
+      "resurrect": "shellomancy.ledger.resurrect"
     }
   }
 }
