@@ -3189,7 +3189,10 @@
       "thisTodo": "This todo",
       "clickToOpen": "Click to open",
       "othersPlaced": "other placed todos in",
-      "nearest": "Nearest neighbours"
+      "nearest": "Nearest neighbours",
+      "nearby": "Nearby",
+      "wholeProject": "Whole project",
+      "outside": "outside this view"
     },
     "fields": {
       "status": "Status",

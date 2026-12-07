@@ -1020,7 +1020,10 @@
       "thisTodo": "This action item",
       "clickToOpen": "Click to open",
       "othersPlaced": "other placed action items in",
-      "nearest": "Nearest action items"
+      "nearest": "Nearest action items",
+      "nearby": "Local scope",
+      "wholeProject": "Full portfolio",
+      "outside": "out of scope"
     },
     "fields": {
       "status": "Status",

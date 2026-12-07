@@ -3189,7 +3189,10 @@
       "thisTodo": "This task",
       "clickToOpen": "Click to open",
       "othersPlaced": "other placed tasks in",
-      "nearest": "Nearest tasks"
+      "nearest": "Nearest tasks",
+      "nearby": "Nearby",
+      "wholeProject": "Whole hold",
+      "outside": "beyond this tunnel"
     },
     "fields": {
       "status": "Status",

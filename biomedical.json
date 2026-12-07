@@ -3189,7 +3189,10 @@
       "thisTodo": "This assay",
       "clickToOpen": "Click to open",
       "othersPlaced": "other placed assays in",
-      "nearest": "Nearest assays"
+      "nearest": "Nearest assays",
+      "nearby": "Nearby",
+      "wholeProject": "Whole study",
+      "outside": "outside this field"
     },
     "fields": {
       "status": "Status",

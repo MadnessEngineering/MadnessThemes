@@ -3189,7 +3189,10 @@
       "thisTodo": "This ticket",
       "clickToOpen": "Click to open",
       "othersPlaced": "other placed tickets in",
-      "nearest": "Nearest tickets"
+      "nearest": "Nearest tickets",
+      "nearby": "Nearby",
+      "wholeProject": "Whole queue",
+      "outside": "outside this view"
     },
     "fields": {
       "status": "Status",

@@ -1091,7 +1091,10 @@
       "thisTodo": "todoDetail.coordinates.thisTodo",
       "clickToOpen": "todoDetail.coordinates.clickToOpen",
       "othersPlaced": "todoDetail.coordinates.othersPlaced",
-      "nearest": "todoDetail.coordinates.nearest"
+      "nearest": "todoDetail.coordinates.nearest",
+      "nearby": "todoDetail.coordinates.nearby",
+      "wholeProject": "todoDetail.coordinates.wholeProject",
+      "outside": "todoDetail.coordinates.outside"
     },
     "fields": {
       "status": "todoDetail.fields.status",

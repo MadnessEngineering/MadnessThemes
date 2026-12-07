@@ -1091,7 +1091,10 @@
       "thisTodo": "This specimen",
       "clickToOpen": "Click to open",
       "othersPlaced": "other placed specimens in",
-      "nearest": "Nearest specimens"
+      "nearest": "Nearest specimens",
+      "nearby": "Nearby",
+      "wholeProject": "Whole laboratory",
+      "outside": "beyond the lens"
     },
     "fields": {
       "status": "Status",

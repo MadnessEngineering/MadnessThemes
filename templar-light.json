@@ -3190,7 +3190,10 @@
       "thisTodo": "This charge",
       "clickToOpen": "Click to open",
       "othersPlaced": "other placed charges in",
-      "nearest": "Nearest charges"
+      "nearest": "Nearest charges",
+      "nearby": "Nearby",
+      "wholeProject": "Whole order",
+      "outside": "beyond this ground"
     },
     "fields": {
       "status": "Status",

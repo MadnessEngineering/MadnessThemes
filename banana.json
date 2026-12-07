@@ -3189,7 +3189,10 @@
       "thisTodo": "This banana",
       "clickToOpen": "Click to open",
       "othersPlaced": "other placed bananas in",
-      "nearest": "Nearest bananas"
+      "nearest": "Nearest bananas",
+      "nearby": "Nearby",
+      "wholeProject": "Whole bunch",
+      "outside": "outside this view"
     },
     "fields": {
       "status": "Status",
