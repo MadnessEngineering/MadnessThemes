@@ -771,7 +771,9 @@
     },
     "tooltip": {
       "unsavedChanges": "Pending operational modifications require action.",
-      "moveToPersonal": "Reassign this shared deliverable to your personal backlog"
+      "moveToPersonal": "Reassign this shared deliverable to your personal backlog",
+      "created": "Deliverable initiated {{created}}",
+      "createdUpdated": "Deliverable initiated {{created}} · last actioned {{updated}}"
     },
     "labels": {
       "readOnly": "🔒 Read-Only Access",

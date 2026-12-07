@@ -842,7 +842,9 @@
     },
     "tooltip": {
       "unsavedChanges": "You have unsaved changes",
-      "moveToPersonal": "Click to move this todo to your personal list"
+      "moveToPersonal": "Click to move this todo to your personal list",
+      "created": "Created {{created}}",
+      "createdUpdated": "Created {{created}} · updated {{updated}}"
     },
     "labels": {
       "readOnly": "🔒 Read-Only",

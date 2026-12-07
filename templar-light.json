@@ -842,7 +842,9 @@
     },
     "tooltip": {
       "unsavedChanges": "You have uninscribed amendments",
-      "moveToPersonal": "Claim this shared quest as thine own"
+      "moveToPersonal": "Claim this shared quest as thine own",
+      "created": "Inscribed {{created}}",
+      "createdUpdated": "Inscribed {{created}} · last amended {{updated}}"
     },
     "labels": {
       "readOnly": "🔒 Sealed",

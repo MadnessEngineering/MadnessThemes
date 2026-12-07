@@ -453,7 +453,9 @@
     },
     "tooltip": {
       "unsavedChanges": "You have unsaved changes",
-      "moveToPersonal": "Claim this shared experiment into your personal lab"
+      "moveToPersonal": "Claim this shared experiment into your personal lab",
+      "created": "Logged {{created}}",
+      "createdUpdated": "Logged {{created}} · last modified {{updated}}"
     },
     "labels": {
       "readOnly": "🔒 Read-Only",

@@ -842,7 +842,9 @@
     },
     "tooltip": {
       "unsavedChanges": "Unsaved tactical data",
-      "moveToPersonal": "Claim shared task to personal"
+      "moveToPersonal": "Claim shared task to personal",
+      "created": "Issued {{created}}",
+      "createdUpdated": "Issued {{created}} · updated {{updated}}"
     },
     "labels": {
       "readOnly": "🔒 Locked",

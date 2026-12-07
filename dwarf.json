@@ -842,7 +842,9 @@
     },
     "tooltip": {
       "unsavedChanges": "Ore modifications await chiseling",
-      "moveToPersonal": "Claim this shared task fer yer own hoard"
+      "moveToPersonal": "Claim this shared task fer yer own hoard",
+      "created": "Carved {{created}}",
+      "createdUpdated": "Carved {{created}} · last chiseled {{updated}}"
     },
     "labels": {
       "readOnly": "🔒 Stone Reader Mode",

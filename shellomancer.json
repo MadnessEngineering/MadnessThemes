@@ -842,7 +842,9 @@
     },
     "tooltip": {
       "unsavedChanges": "Mystical modifications await archiving",
-      "moveToPersonal": "Claim this shared artifact into thy personal grimoire"
+      "moveToPersonal": "Claim this shared artifact into thy personal grimoire",
+      "created": "Conjured {{created}}",
+      "createdUpdated": "Conjured {{created}} · last enchanted {{updated}}"
     },
     "labels": {
       "readOnly": "🔒 Observatory Mode",

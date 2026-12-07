@@ -842,7 +842,9 @@
     },
     "tooltip": {
       "unsavedChanges": "Unsaved changes pending",
-      "moveToPersonal": "Transfer this shared specimen to your personal lab"
+      "moveToPersonal": "Transfer this shared specimen to your personal lab",
+      "created": "Protocol opened {{created}}",
+      "createdUpdated": "Protocol opened {{created}} · last revised {{updated}}"
     },
     "labels": {
       "readOnly": "🔒 Read-Only",

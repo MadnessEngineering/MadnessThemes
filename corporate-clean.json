@@ -842,7 +842,9 @@
     },
     "tooltip": {
       "unsavedChanges": "You have unsaved changes",
-      "moveToPersonal": "Move this shared task to your personal list"
+      "moveToPersonal": "Move this shared task to your personal list",
+      "created": "Created {{created}}",
+      "createdUpdated": "Created {{created}} · updated {{updated}}"
     },
     "labels": {
       "readOnly": "🔒 Read-Only",

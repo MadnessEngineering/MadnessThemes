@@ -842,7 +842,9 @@
     },
     "tooltip": {
       "unsavedChanges": "Banana modifications await stashing",
-      "moveToPersonal": "Peel this shared todo into your personal bunch"
+      "moveToPersonal": "Peel this shared todo into your personal bunch",
+      "created": "Picked {{created}}",
+      "createdUpdated": "Picked {{created}} · last peeled {{updated}}"
     },
     "labels": {
       "readOnly": "🔒 Monkey See Mode",

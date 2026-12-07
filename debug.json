@@ -842,7 +842,9 @@
     },
     "tooltip": {
       "unsavedChanges": "todoList.tooltip.unsavedChanges",
-      "moveToPersonal": "todoList.tooltip.moveToPersonal"
+      "moveToPersonal": "todoList.tooltip.moveToPersonal",
+      "created": "todoList.tooltip.created",
+      "createdUpdated": "todoList.tooltip.createdUpdated"
     },
     "labels": {
       "readOnly": "todoList.labels.readOnly",

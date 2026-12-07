@@ -842,7 +842,9 @@
     },
     "tooltip": {
       "unsavedChanges": "You have uncommitted changes",
-      "moveToPersonal": "Claim shared task into your personal ops queue"
+      "moveToPersonal": "Claim shared task into your personal ops queue",
+      "created": "Opened {{created}}",
+      "createdUpdated": "Opened {{created}} · last changed {{updated}}"
     },
     "labels": {
       "readOnly": "🔒 Read-Only",
