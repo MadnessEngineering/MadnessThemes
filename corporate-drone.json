@@ -3781,9 +3781,9 @@
     },
     "TODO_SPELLS": {
       "description": "Leverage optimizations on the deliverable you are editing",
-      "ENHANCE_DESCRIPTION": "Choose Value-Add Optimization; press again to execute",
-      "PERFORM_GEOMANCY": "Choose Vertical Integration; press again to execute",
-      "CONSOLIDATE_SIMILAR": "Choose Synergistic Consolidation; press again to execute"
+      "ENHANCE_DESCRIPTION": "Execute Value-Add Optimization (in the editor: select, then press again)",
+      "PERFORM_GEOMANCY": "Execute Vertical Integration (in the editor: select, then press again)",
+      "CONSOLIDATE_SIMILAR": "Execute Synergistic Consolidation (in the editor: select, then press again)"
     },
     "BRIGHTNESS": {
       "description": "Adjust site-wide brightness",

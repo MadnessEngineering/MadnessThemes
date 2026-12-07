@@ -3781,9 +3781,9 @@
     },
     "TODO_SPELLS": {
       "description": "Run scripts on the card you are editing",
-      "ENHANCE_DESCRIPTION": "Choose reformat_text; press again to run",
-      "PERFORM_GEOMANCY": "Choose map_network; press again to run",
-      "CONSOLIDATE_SIMILAR": "Choose dedupe; press again to run"
+      "ENHANCE_DESCRIPTION": "Run reformat_text (in the editor: pick, then press again)",
+      "PERFORM_GEOMANCY": "Run map_network (in the editor: pick, then press again)",
+      "CONSOLIDATE_SIMILAR": "Run dedupe (in the editor: pick, then press again)"
     },
     "BRIGHTNESS": {
       "description": "Adjust site-wide brightness",

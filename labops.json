@@ -3781,9 +3781,9 @@
     },
     "TODO_SPELLS": {
       "description": "Run diagnostics on the ticket you are editing",
-      "ENHANCE_DESCRIPTION": "Choose Abstract Refinement; press again to run",
-      "PERFORM_GEOMANCY": "Choose LIMS Integration; press again to run",
-      "CONSOLIDATE_SIMILAR": "Choose Sample Batching; press again to run"
+      "ENHANCE_DESCRIPTION": "Run Abstract Refinement (in the editor: pick, then press again)",
+      "PERFORM_GEOMANCY": "Run LIMS Integration (in the editor: pick, then press again)",
+      "CONSOLIDATE_SIMILAR": "Run Sample Batching (in the editor: pick, then press again)"
     },
     "BRIGHTNESS": {
       "description": "Adjust site-wide brightness",

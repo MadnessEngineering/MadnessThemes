@@ -3781,9 +3781,9 @@
     },
     "TODO_SPELLS": {
       "description": "Cast spells on the experiment you are editing",
-      "ENHANCE_DESCRIPTION": "Choose Arcane Clarification; press again to cast",
-      "PERFORM_GEOMANCY": "Choose Ley Line Alignment; press again to cast",
-      "CONSOLIDATE_SIMILAR": "Choose Alchemical Fusion; press again to cast"
+      "ENHANCE_DESCRIPTION": "Cast Arcane Clarification (in the editor: pick, then press again)",
+      "PERFORM_GEOMANCY": "Cast Ley Line Alignment (in the editor: pick, then press again)",
+      "CONSOLIDATE_SIMILAR": "Cast Alchemical Fusion (in the editor: pick, then press again)"
     },
     "BRIGHTNESS": {
       "description": "Adjust the laboratory's brightness",

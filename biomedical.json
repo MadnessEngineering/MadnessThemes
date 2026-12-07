@@ -3781,9 +3781,9 @@
     },
     "TODO_SPELLS": {
       "description": "Run analyses on the assay you are editing",
-      "ENHANCE_DESCRIPTION": "Choose Clinical Interpretation; press again to run",
-      "PERFORM_GEOMANCY": "Choose Molecular Docking; press again to run",
-      "CONSOLIDATE_SIMILAR": "Choose Serum Pooling; press again to run"
+      "ENHANCE_DESCRIPTION": "Run Clinical Interpretation (in the editor: pick, then press again)",
+      "PERFORM_GEOMANCY": "Run Molecular Docking (in the editor: pick, then press again)",
+      "CONSOLIDATE_SIMILAR": "Run Serum Pooling (in the editor: pick, then press again)"
     },
     "BRIGHTNESS": {
       "description": "Adjust site-wide brightness",

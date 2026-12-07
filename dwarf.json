@@ -3781,9 +3781,9 @@
     },
     "TODO_SPELLS": {
       "description": "Work runes on the task you are editing",
-      "ENHANCE_DESCRIPTION": "Choose Polishing Gems; press again to strike",
-      "PERFORM_GEOMANCY": "Choose Vein Tracking; press again to strike",
-      "CONSOLIDATE_SIMILAR": "Choose Smelting Down; press again to strike"
+      "ENHANCE_DESCRIPTION": "Strike Polishing Gems (in the editor: pick, then strike again)",
+      "PERFORM_GEOMANCY": "Strike Vein Tracking (in the editor: pick, then strike again)",
+      "CONSOLIDATE_SIMILAR": "Strike Smelting Down (in the editor: pick, then strike again)"
     },
     "BRIGHTNESS": {
       "description": "Adjust brightness across the mine",

@@ -3781,9 +3781,9 @@
     },
     "TODO_SPELLS": {
       "description": "Deploy tactics on the card you are editing",
-      "ENHANCE_DESCRIPTION": "Choose Tactical Overhaul; press again to deploy",
-      "PERFORM_GEOMANCY": "Choose Grid Mapping; press again to deploy",
-      "CONSOLIDATE_SIMILAR": "Choose Squad Merging; press again to deploy"
+      "ENHANCE_DESCRIPTION": "Deploy Tactical Overhaul (in the editor: pick, then press again)",
+      "PERFORM_GEOMANCY": "Deploy Grid Mapping (in the editor: pick, then press again)",
+      "CONSOLIDATE_SIMILAR": "Deploy Squad Merging (in the editor: pick, then press again)"
     },
     "BRIGHTNESS": {
       "description": "Adjust site-wide brightness",

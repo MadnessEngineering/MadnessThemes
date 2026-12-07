@@ -3782,9 +3782,9 @@
     },
     "TODO_SPELLS": {
       "description": "Perform rites on the charge you are editing",
-      "ENHANCE_DESCRIPTION": "Choose Divine Revelation; press again to perform",
-      "PERFORM_GEOMANCY": "Choose Hallowed Ground; press again to perform",
-      "CONSOLIDATE_SIMILAR": "Choose Sacred Union; press again to perform"
+      "ENHANCE_DESCRIPTION": "Perform Divine Revelation (in the editor: pick, then press again)",
+      "PERFORM_GEOMANCY": "Perform Hallowed Ground (in the editor: pick, then press again)",
+      "CONSOLIDATE_SIMILAR": "Perform Sacred Union (in the editor: pick, then press again)"
     },
     "BRIGHTNESS": {
       "description": "Adjust the light across every hall",
