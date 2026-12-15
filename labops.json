@@ -1431,6 +1431,13 @@
       "status": "Status",
       "project": "Service",
       "dueDate": "Deadline"
+    },
+    "agentFields": {
+      "title": "Agent-written fields",
+      "hint": "read-only, left unchanged on commit",
+      "topLevel": "top level",
+      "showAll": "Show all",
+      "showLess": "Show less"
     }
   },
   "mindMap": {

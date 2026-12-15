@@ -1333,7 +1333,14 @@
     "saving": "Saveting…",
     "viewMode": "View Mode",
     "editMode": "Edit Mode",
-    "error": "Save failed"
+    "error": "Save failed",
+    "agentFields": {
+      "title": "Agent-hewn fields",
+      "hint": "read-only, left untouched when you save",
+      "topLevel": "top level",
+      "showAll": "Show all",
+      "showLess": "Show less"
+    }
   },
   "mindMap": {
     "controls": {

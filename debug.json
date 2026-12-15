@@ -1438,7 +1438,14 @@
     "saving": "editableTodoCard.saving",
     "viewMode": "editableTodoCard.viewMode",
     "editMode": "editableTodoCard.editMode",
-    "error": "editableTodoCard.error"
+    "error": "editableTodoCard.error",
+    "agentFields": {
+      "title": "editableTodoCard.agentFields.title",
+      "hint": "editableTodoCard.agentFields.hint",
+      "topLevel": "editableTodoCard.agentFields.topLevel",
+      "showAll": "editableTodoCard.agentFields.showAll",
+      "showLess": "editableTodoCard.agentFields.showLess"
+    }
   },
   "mindMap": {
     "controls": {

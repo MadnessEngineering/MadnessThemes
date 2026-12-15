@@ -1465,7 +1465,14 @@
     "saving": "Saveting…",
     "viewMode": "View Mode",
     "editMode": "Edit Mode",
-    "error": "Save failed"
+    "error": "Save failed",
+    "agentFields": {
+      "title": "Agent-supplied data points",
+      "hint": "read-only – preserved as-is when you save",
+      "topLevel": "top level",
+      "showAll": "Show full detail",
+      "showLess": "Show less detail"
+    }
   },
   "mindMap": {
     "controls": {

@@ -1432,7 +1432,14 @@
     "saving": "Inscribing…",
     "viewMode": "Examination Mode",
     "editMode": "Amendment Mode",
-    "error": "Inscription failed"
+    "error": "Inscription failed",
+    "agentFields": {
+      "title": "Agent-penned fields",
+      "hint": "read-only, kept as written when you inscribe",
+      "topLevel": "top level",
+      "showAll": "Show all",
+      "showLess": "Show less"
+    }
   },
   "mindMap": {
     "controls": {

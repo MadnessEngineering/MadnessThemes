@@ -1333,7 +1333,14 @@
     "saving": "Recording…",
     "viewMode": "Read Mode",
     "editMode": "Amend Mode",
-    "error": "Record failed"
+    "error": "Record failed",
+    "agentFields": {
+      "title": "Agent-entered fields",
+      "hint": "read-only, retained unchanged when you record",
+      "topLevel": "top level",
+      "showAll": "Show all",
+      "showLess": "Show less"
+    }
   },
   "mindMap": {
     "controls": {
