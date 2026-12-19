@@ -483,7 +483,9 @@
     "replayTutorial": "Replay Orientation",
     "userManagement": "Personnel Management",
     "support": "Consult Principal Investigator",
-    "lessonRefiner": "Note Refiner"
+    "lessonRefiner": "Note Refiner",
+    "switchAccount": "Switch Researcher",
+    "signedInAs": "Signed in as"
   },
   "notifications": {
     "aiInsightsGenerated": "🧠 AI analysis generated! Check the enhanced description.",
@@ -1243,6 +1245,16 @@
       "authRequired": "Authentication required",
       "configNotFound": "Authentication not configured",
       "tokenInvalid": "Access token has expired"
+    },
+    "session": {
+      "signedInAs": "Signed in with Google as {{email}}",
+      "explainer": "Signing out ends your session here. Your browser stays signed in to Google, so the next sign-in asks which Google account to use.",
+      "googleSignOut": "Sign out of Google in this browser",
+      "googleSignOutHint": "Google's own sign-out: it signs this browser out of every Google account and service (Gmail, YouTube…), not just this site.",
+      "redirecting": "Signed out. Opening Google's account chooser…",
+      "title": "Session",
+      "switchAccount": "Switch Researcher",
+      "signOut": "Sign Out"
     }
   },
   "editableTodoCard": {

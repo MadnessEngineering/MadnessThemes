@@ -483,7 +483,9 @@
     "replayTutorial": "Replay Tutorial",
     "userManagement": "User Management",
     "support": "Call the Overseer",
-    "lessonRefiner": "Lesson Refiner"
+    "lessonRefiner": "Lesson Refiner",
+    "switchAccount": "Swap Miner",
+    "signedInAs": "Mining as"
   },
   "notifications": {
     "aiInsightsGenerated": "🧠 Stonecraft insights unearthed! Review the enhanced mining notes.",
@@ -1243,6 +1245,16 @@
       "authRequired": "Forge authentication required to access mining hall",
       "configNotFound": "Authentication apparatus not configured",
       "tokenInvalid": "Yer forge pass-rune has gone stale"
+    },
+    "session": {
+      "signedInAs": "Signed in with Google as {{email}}",
+      "explainer": "Signing out ends your session here. Your browser stays signed in to Google, so the next sign-in asks which Google account to use.",
+      "googleSignOut": "Sign out of Google in this browser",
+      "googleSignOutHint": "Google's own sign-out: it signs this browser out of every Google account and service (Gmail, YouTube…), not just this site.",
+      "redirecting": "Signed out. Opening Google's account chooser…",
+      "title": "Mine Pass",
+      "switchAccount": "Swap Miner",
+      "signOut": "Exit Mine"
     }
   },
   "editableTodoCard": {

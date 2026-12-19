@@ -483,7 +483,9 @@
     "themeGallery": "Theme Gallery",
     "logout": "Log Out",
     "support": "Operations Support",
-    "lessonRefiner": "Runbook Refiner"
+    "lessonRefiner": "Runbook Refiner",
+    "switchAccount": "Switch Operator",
+    "signedInAs": "On shift as"
   },
   "notifications": {
     "aiInsightsGenerated": "🧪 Lab analysis complete. Review enhanced protocol notes.",
@@ -1341,6 +1343,16 @@
       "authRequired": "Authentication required to access lab operations",
       "configNotFound": "Authentication configuration not found",
       "tokenInvalid": "Access token has expired"
+    },
+    "session": {
+      "signedInAs": "Signed in with Google as {{email}}",
+      "explainer": "Signing out ends your session here. Your browser stays signed in to Google, so the next sign-in asks which Google account to use.",
+      "googleSignOut": "Sign out of Google in this browser",
+      "googleSignOutHint": "Google's own sign-out: it signs this browser out of every Google account and service (Gmail, YouTube…), not just this site.",
+      "redirecting": "Signed out. Opening Google's account chooser…",
+      "title": "Operator Session",
+      "switchAccount": "Switch Operator",
+      "signOut": "Log Out"
     }
   },
   "editableTodoCard": {

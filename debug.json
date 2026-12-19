@@ -483,7 +483,9 @@
     "themeGallery": "menu.themeGallery",
     "logout": "menu.logout",
     "support": "menu.support",
-    "lessonRefiner": "menu.lessonRefiner"
+    "lessonRefiner": "menu.lessonRefiner",
+    "switchAccount": "menu.switchAccount",
+    "signedInAs": "menu.signedInAs"
   },
   "notifications": {
     "aiInsightsGenerated": "notifications.aiInsightsGenerated",
@@ -1348,6 +1350,16 @@
       "authRequired": "auth.errors.authRequired",
       "configNotFound": "auth.errors.configNotFound",
       "tokenInvalid": "auth.errors.tokenInvalid"
+    },
+    "session": {
+      "title": "auth.session.title",
+      "switchAccount": "auth.session.switchAccount",
+      "signOut": "auth.session.signOut",
+      "signedInAs": "auth.session.signedInAs",
+      "explainer": "auth.session.explainer",
+      "googleSignOut": "auth.session.googleSignOut",
+      "googleSignOutHint": "auth.session.googleSignOutHint",
+      "redirecting": "auth.session.redirecting"
     }
   },
   "editableTodoCard": {

@@ -483,7 +483,9 @@
     "themeGallery": "Vestment Gallery",
     "logout": "Depart",
     "support": "Chapter Support",
-    "lessonRefiner": "Chronicle Refiner"
+    "lessonRefiner": "Chronicle Refiner",
+    "switchAccount": "Change Knight",
+    "signedInAs": "Serving as"
   },
   "notifications": {
     "aiInsightsGenerated": "📜 The Oracle has spoken! Review the divine insights.",
@@ -1342,6 +1344,16 @@
       "authRequired": "Thou must pledge thy oath to access the Order's chambers",
       "configNotFound": "The sacred gateway configuration is lost",
       "tokenInvalid": "Access seal has expired"
+    },
+    "session": {
+      "signedInAs": "Signed in with Google as {{email}}",
+      "explainer": "Signing out ends your session here. Your browser stays signed in to Google, so the next sign-in asks which Google account to use.",
+      "googleSignOut": "Sign out of Google in this browser",
+      "googleSignOutHint": "Google's own sign-out: it signs this browser out of every Google account and service (Gmail, YouTube…), not just this site.",
+      "redirecting": "Signed out. Opening Google's account chooser…",
+      "title": "Seal of Passage",
+      "switchAccount": "Change Knight",
+      "signOut": "Depart"
     }
   },
   "editableTodoCard": {
