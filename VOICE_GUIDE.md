@@ -562,7 +562,14 @@ missing key never breaks anything; it just speaks English. Layout: `hotkeys.<CAT
   (the Keyboard board adds its own sentence after it) that never names a key. They're the one exception to
   noun-swaps-only: stub themes voice them from the file's own lexicon. corporate-clean mirrors standard.
 - `debug.json` is mechanical: value == its own key path (so it drops `{{placeholders}}`, like the rest of that file).
-- `SWARMDESK` and `PORTALS` are deferred (`DEFERRED_CATEGORIES` in the parity test).
+- **`SWARMDESK`** (voiced 2026-12-23) also reaches SwarmDesk itself: the dashboard publishes the resolved strings as
+  `window.__HOTKEY_DESCRIPTIONS` for its keymap board and hover hints. SwarmDesk's own UI is not themed, so its
+  on-screen names stay literal (Todo Summoner, Quest Trails, Waypoint Navigator, Cartographer's Table, Agent War Room,
+  Tag/Project Console, T dial, armory wall, MCP wall, Calm / Wild) and so do CYCLE_CITY_METRIC's six metric names;
+  the voice goes on the verbs and the generic nouns (todo, project, panel, quest, line). Movement, look, sprint and
+  the numbered slots stay plain. A destructive hint never borrows a word the app uses for something gentler
+  (biomedical's "archive" for delete, now that todos can be archived).
+- `PORTALS` is deferred (`DEFERRED_CATEGORIES` in the parity test).
 
 ---
 
