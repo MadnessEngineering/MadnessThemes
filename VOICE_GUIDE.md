@@ -569,6 +569,12 @@ missing key never breaks anything; it just speaks English. Layout: `hotkeys.<CAT
   the voice goes on the verbs and the generic nouns (todo, project, panel, quest, line). Movement, look, sprint and
   the numbered slots stay plain. A destructive hint never borrows a word the app uses for something gentler
   (biomedical's "archive" for delete, now that todos can be archived).
+- **`hotkeys.ui.board.*`** (voiced 2026-12-24) is the keymap board's own chrome (SwarmDesk's `?` panel and
+  Settings → Keyboard): panel and tab title, search placeholder, buttons, status lines, detail notes, zoom titles.
+  The dashboard publishes every `hotkeys.ui` string raw as `window.__HOTKEY_UI` and SwarmDesk fills the
+  `{{placeholders}}` (`SwarmDesk/keymap/keymap-words.js`, whose English mirrors standard's word for word, tested).
+  Buttons ≤3 words, Title Case where the file's buttons are, keep "Esc". Unbind, the clash, e.code and problem lines and
+  the move-over-a-bound-key confirm stay plain (the problem lines are English in every voice). `hotkeys.ui.or` is also the hover hints' word between two caps.
 - `PORTALS` is deferred (`DEFERRED_CATEGORIES` in the parity test).
 
 ---
