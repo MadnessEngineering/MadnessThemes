@@ -2,6 +2,10 @@
   "themeName": "labops",
   "displayName": "LabOps",
   "mode": "dark",
+  "fonts": {
+    "chrome": "monospace",
+    "reading": "\"Roboto\", \"Helvetica\", \"Arial\", sans-serif"
+  },
   "description": "LabOps dark theme: deep teal-navy surfaces, vivid teal-blue accents, scientific precision.",
   "icon": "🔬",
   "version": "1.4.0",

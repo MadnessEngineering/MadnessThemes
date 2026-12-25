@@ -2,6 +2,10 @@
   "themeName": "hazmat",
   "displayName": "Hazmat",
   "mode": "dark",
+  "fonts": {
+    "chrome": "monospace",
+    "reading": "\"Roboto\", \"Helvetica\", \"Arial\", sans-serif"
+  },
   "description": "Caution yellow and warning orange on toxic black",
   "icon": "☢️",
   "version": "1.0.0",

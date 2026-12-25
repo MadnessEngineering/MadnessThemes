@@ -2,6 +2,10 @@
   "themeName": "terminal",
   "displayName": "Terminal",
   "mode": "dark",
+  "fonts": {
+    "chrome": "monospace",
+    "reading": "\"Roboto\", \"Helvetica\", \"Arial\", sans-serif"
+  },
   "description": "Classic phosphor green on pure black",
   "icon": "🖥️",
   "version": "1.0.0",

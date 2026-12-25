@@ -2,6 +2,10 @@
   "themeName": "corporate-clean",
   "displayName": "Corporate Clean",
   "mode": "dark",
+  "fonts": {
+    "chrome": "monospace",
+    "reading": "\"Roboto\", \"Helvetica\", \"Arial\", sans-serif"
+  },
   "description": "Professional blue and gray - maximum productivity efficiency",
   "icon": "💼",
   "version": "1.0.0",

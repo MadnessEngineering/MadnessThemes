@@ -2,6 +2,10 @@
   "themeName": "debug",
   "displayName": "Debug Mode",
   "mode": "dark",
+  "fonts": {
+    "chrome": "monospace",
+    "reading": "\"Roboto\", \"Helvetica\", \"Arial\", sans-serif"
+  },
   "description": "High contrast hot pink and lime - for visual debugging and testing",
   "icon": "🐛",
   "version": "1.0.0",

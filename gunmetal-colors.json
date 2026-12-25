@@ -2,6 +2,10 @@
   "themeName": "gunmetal",
   "displayName": "Gunmetal Arsenal",
   "mode": "dark",
+  "fonts": {
+    "chrome": "monospace",
+    "reading": "\"Roboto\", \"Helvetica\", \"Arial\", sans-serif"
+  },
   "description": "Sleek industrial theme with gunmetal grays, steel blues, and polished metal accents",
   "icon": "🔫",
   "version": "1.0.0",

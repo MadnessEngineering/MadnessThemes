@@ -2,6 +2,10 @@
   "themeName": "mad-laboratory",
   "displayName": "Mad Laboratory",
   "mode": "dark",
+  "fonts": {
+    "chrome": "monospace",
+    "reading": "\"Roboto\", \"Helvetica\", \"Arial\", sans-serif"
+  },
   "description": "Mystical purple and toxic green - for the true mad scientist aesthetic",
   "icon": "🧪",
   "version": "1.1.0",

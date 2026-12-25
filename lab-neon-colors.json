@@ -2,6 +2,10 @@
   "themeName": "lab-neon",
   "displayName": "Lab Neon",
   "mode": "dark",
+  "fonts": {
+    "chrome": "monospace",
+    "reading": "\"Roboto\", \"Helvetica\", \"Arial\", sans-serif"
+  },
   "description": "Inventorium landing palette - neon green and electric cyan on near-black",
   "icon": "🟢",
   "version": "1.0.0",
